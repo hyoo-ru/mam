@@ -28,6 +28,8 @@ To build any module to standalone bundle and test it in nodejs use `mam` like:
 npm exec mam@latest path/to/module
 ```
 
+For more information about build see mol/build/readme.md
+
 # Common patterns in examples
 
 ## TypeScript module
